@@ -1,0 +1,6 @@
+rule,planted_cases,flagged_accounts,detected,missed,other_flags,recall,precision
+R1_STRUCTURING,25,25,25,0,0,1.0,1.0
+R2_PASS_THROUGH,20,35,20,0,15,1.0,0.571
+R3_HIGH_RISK_JURISDICTION,12,12,12,0,0,1.0,1.0
+R4_DORMANT_REACTIVATION,15,15,15,0,0,1.0,1.0
+CTR_CASH_ABOVE_10L,8,8,8,0,0,1.0,1.0

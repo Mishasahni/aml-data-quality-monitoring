@@ -1,0 +1,15 @@
+check_id,dimension,table_name,description,population,failed,pass_rate_pct
+DQ01,Completeness,customers,Customer risk rating is missing,1500,40,97.33
+DQ02,Completeness,customers,KYC last-reviewed date is missing,1500,60,96.0
+DQ03,Completeness,customers,PAN not on file,1500,25,98.33
+DQ04,Validity,transactions_feed,Amount is zero or negative,224183,30,99.99
+DQ05,Validity,transactions_feed,Transaction date outside the reporting period,224183,20,99.99
+DQ06,Validity,transactions_feed,Channel not in reference list,224183,15,99.99
+DQ07,Validity,transactions_feed,Counterparty country code not in reference list,224183,15,99.99
+DQ08,Uniqueness,transactions_feed,Duplicate transaction rows (same txn_id),224183,120,99.95
+DQ09,Referential integrity,transactions_feed,Transaction account not found in accounts,224183,18,99.99
+DQ10,Referential integrity,accounts,Account customer not found in customers,1780,10,99.44
+DQ11,Consistency,transactions_feed,Transaction posted on or after account closure,224183,22,99.99
+DQ12,Consistency,customers,PEP customer not rated High risk,18,6,66.67
+DQ13,Timeliness,customers,KYC review overdue for the customer risk rating,1400,90,93.57
+DQ14,Compliance,transactions_feed,"Cash deposit above Rs 50,000 by a customer without PAN",106,15,85.85

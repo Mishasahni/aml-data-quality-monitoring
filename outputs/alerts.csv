@@ -1,0 +1,88 @@
+alert_id,rule_id,account_id,first_seen,txn_count,total_amount,detail,customer_id,segment,risk_rating,pep_flag,risk_score,priority
+AL0001,R3_HIGH_RISK_JURISDICTION,A001357,2025-04-10,2,2543033.94,"SWIFT with KP,IR",C01151,Retail,High,0,7.5,High
+AL0002,R3_HIGH_RISK_JURISDICTION,A000222,2025-09-29,3,3933634.92,SWIFT with IR,C00192,Retail,Medium,0,6.0,High
+AL0003,R2_PASS_THROUGH,A000299,2025-05-23,4,4300629.97,4 large credits with 80%+ moved out within 48 hours,C00258,Retail,High,0,6.0,High
+AL0004,R2_PASS_THROUGH,A000633,2025-09-09,2,1457340.75,2 large credits with 80%+ moved out within 48 hours,C00544,HNI,High,0,6.0,High
+AL0005,R2_PASS_THROUGH,A000796,2025-04-09,4,2499774.32,4 large credits with 80%+ moved out within 48 hours,C00682,Retail,High,0,6.0,High
+AL0006,R3_HIGH_RISK_JURISDICTION,A001164,2025-04-24,3,2875829.51,SWIFT with IR,C00987,Retail,Medium,0,6.0,High
+AL0007,R3_HIGH_RISK_JURISDICTION,A001337,2025-08-02,2,1474635.16,"SWIFT with MM,KP",C01133,Retail,Medium,0,6.0,High
+AL0008,R2_PASS_THROUGH,A001554,2025-07-21,4,3374448.19,4 large credits with 80%+ moved out within 48 hours,C01317,Retail,Low,1,6.0,High
+AL0009,R3_HIGH_RISK_JURISDICTION,A000172,2025-05-24,2,1485833.13,"SWIFT with MM,KP",C00151,Retail,Low,0,5.0,Medium
+AL0010,R3_HIGH_RISK_JURISDICTION,A000340,2025-08-23,2,2051643.01,SWIFT with MM,C00293,SME,Low,0,5.0,Medium
+AL0011,R3_HIGH_RISK_JURISDICTION,A000453,2025-09-18,3,2308120.16,SWIFT with KP,C00390,SME,Low,0,5.0,Medium
+AL0012,R3_HIGH_RISK_JURISDICTION,A000773,2025-05-07,1,1838913.86,SWIFT with KP,C00660,Retail,Low,0,5.0,Medium
+AL0013,R3_HIGH_RISK_JURISDICTION,A000993,2025-05-05,1,1917343.86,SWIFT with IR,C00846,SME,Low,0,5.0,Medium
+AL0014,R3_HIGH_RISK_JURISDICTION,A001335,2025-08-17,3,3584050.9,"SWIFT with IR,KP,MM",C01132,Retail,Low,0,5.0,Medium
+AL0015,R3_HIGH_RISK_JURISDICTION,A001495,2026-02-15,1,479170.7,SWIFT with KP,C01271,HNI,Low,0,5.0,Medium
+AL0016,R3_HIGH_RISK_JURISDICTION,A001755,2025-04-25,3,3597288.58,"SWIFT with MM,KP,IR",C01481,Retail,Low,0,5.0,Medium
+AL0017,R2_PASS_THROUGH,A000026,2025-08-17,3,1001612.26,3 large credits with 80%+ moved out within 48 hours,C00023,HNI,Medium,0,4.8,Medium
+AL0018,R2_PASS_THROUGH,A000271,2025-11-28,2,1590258.47,2 large credits with 80%+ moved out within 48 hours,C00233,HNI,Medium,0,4.8,Medium
+AL0019,R2_PASS_THROUGH,A000478,2025-04-06,3,1444504.89,3 large credits with 80%+ moved out within 48 hours,C00410,HNI,Medium,0,4.8,Medium
+AL0020,R2_PASS_THROUGH,A001121,2025-06-09,2,2574193.45,2 large credits with 80%+ moved out within 48 hours,C00952,Retail,Medium,0,4.8,Medium
+AL0021,R2_PASS_THROUGH,A001526,2025-09-01,3,2919430.79,3 large credits with 80%+ moved out within 48 hours,C01295,Retail,Medium,0,4.8,Medium
+AL0022,R1_STRUCTURING,A000303,2026-03-10,5,220188.72,Up to 5 cash deposits of Rs 40k-50k within 7 days,C00260,Retail,High,0,4.5,Medium
+AL0023,R4_DORMANT_REACTIVATION,A000381,2026-01-24,1,988706.63,Large transaction after 277 days inactive,C00332,Retail,High,0,4.5,Medium
+AL0024,R1_STRUCTURING,A001102,2025-05-26,6,265556.66,Up to 6 cash deposits of Rs 40k-50k within 7 days,C00936,Retail,High,0,4.5,Medium
+AL0025,R1_STRUCTURING,A001172,2025-09-09,5,224636.35,Up to 5 cash deposits of Rs 40k-50k within 7 days,C00994,Retail,High,0,4.5,Medium
+AL0026,R4_DORMANT_REACTIVATION,A001429,2026-01-20,1,1090902.53,Large transaction after 275 days inactive,C01211,Retail,High,0,4.5,Medium
+AL0027,R4_DORMANT_REACTIVATION,A001535,2026-02-23,1,631473.98,Large transaction after 299 days inactive,C01301,Retail,High,0,4.5,Medium
+AL0028,R2_PASS_THROUGH,A000344,2025-08-12,3,1854965.84,3 large credits with 80%+ moved out within 48 hours,C00297,HNI,Low,0,4.0,Medium
+AL0029,R2_PASS_THROUGH,A000366,2025-06-21,3,2744316.85,3 large credits with 80%+ moved out within 48 hours,C00318,Retail,Low,0,4.0,Medium
+AL0030,R2_PASS_THROUGH,A000415,2025-04-10,4,2846374.86,4 large credits with 80%+ moved out within 48 hours,C00359,Retail,Low,0,4.0,Medium
+AL0031,R2_PASS_THROUGH,A000531,2025-09-24,3,2411165.96,3 large credits with 80%+ moved out within 48 hours,C00457,HNI,Low,0,4.0,Medium
+AL0032,R2_PASS_THROUGH,A000620,2025-04-14,4,2629867.64,4 large credits with 80%+ moved out within 48 hours,C00532,Retail,Low,0,4.0,Medium
+AL0033,R2_PASS_THROUGH,A000647,2025-04-06,4,3938246.71,4 large credits with 80%+ moved out within 48 hours,C00556,Retail,Low,0,4.0,Medium
+AL0034,R2_PASS_THROUGH,A000663,2025-08-20,2,1281127.0,2 large credits with 80%+ moved out within 48 hours,C00569,Retail,Low,0,4.0,Medium
+AL0035,R2_PASS_THROUGH,A000716,2025-04-10,2,690533.23,2 large credits with 80%+ moved out within 48 hours,C00614,HNI,Low,0,4.0,Medium
+AL0036,R2_PASS_THROUGH,A000721,2025-04-25,3,1850839.3,3 large credits with 80%+ moved out within 48 hours,C00619,Retail,Low,0,4.0,Medium
+AL0037,R2_PASS_THROUGH,A000786,2025-04-08,3,1502409.51,3 large credits with 80%+ moved out within 48 hours,C00673,HNI,Low,0,4.0,Medium
+AL0038,R2_PASS_THROUGH,A000847,2025-09-15,4,5161759.4,4 large credits with 80%+ moved out within 48 hours,C00724,SME,Low,0,4.0,Medium
+AL0039,R2_PASS_THROUGH,A000940,2025-08-23,2,1506863.08,2 large credits with 80%+ moved out within 48 hours,C00803,SME,Low,0,4.0,Medium
+AL0040,R2_PASS_THROUGH,A001024,2025-06-23,3,831847.22,3 large credits with 80%+ moved out within 48 hours,C00873,HNI,Low,0,4.0,Medium
+AL0041,R2_PASS_THROUGH,A001106,2025-04-23,4,4402213.05,4 large credits with 80%+ moved out within 48 hours,C00938,Retail,Low,0,4.0,Medium
+AL0042,R2_PASS_THROUGH,A001129,2025-04-10,3,2807278.56,3 large credits with 80%+ moved out within 48 hours,C00959,Retail,Low,0,4.0,Medium
+AL0043,R2_PASS_THROUGH,A001266,2025-05-06,4,3285864.5,4 large credits with 80%+ moved out within 48 hours,C01072,Retail,Low,0,4.0,Medium
+AL0044,R2_PASS_THROUGH,A001330,2025-04-14,3,2089796.92,3 large credits with 80%+ moved out within 48 hours,C01128,Retail,Low,0,4.0,Medium
+AL0045,R2_PASS_THROUGH,A001332,2025-04-20,2,1463336.96,2 large credits with 80%+ moved out within 48 hours,C01130,HNI,Low,0,4.0,Medium
+AL0046,R2_PASS_THROUGH,A001461,2025-08-06,2,1910316.37,2 large credits with 80%+ moved out within 48 hours,C01238,Retail,Low,0,4.0,Medium
+AL0047,R2_PASS_THROUGH,A001484,2025-05-06,3,2351238.49,3 large credits with 80%+ moved out within 48 hours,C01260,HNI,Low,0,4.0,Medium
+AL0048,R2_PASS_THROUGH,A001495,2025-07-01,4,2925402.4,4 large credits with 80%+ moved out within 48 hours,C01271,HNI,Low,0,4.0,Medium
+AL0049,R2_PASS_THROUGH,A001573,2025-08-16,4,3503436.21,4 large credits with 80%+ moved out within 48 hours,C01331,Retail,Low,0,4.0,Medium
+AL0050,R2_PASS_THROUGH,A001626,2025-04-17,5,3210827.46,5 large credits with 80%+ moved out within 48 hours,C01375,HNI,Low,0,4.0,Medium
+AL0051,R2_PASS_THROUGH,A001636,2025-04-23,2,796947.65,2 large credits with 80%+ moved out within 48 hours,C01384,HNI,Low,0,4.0,Medium
+AL0052,R2_PASS_THROUGH,A001703,2025-11-06,2,2197078.35,2 large credits with 80%+ moved out within 48 hours,C01436,HNI,Low,0,4.0,Medium
+AL0053,R2_PASS_THROUGH,A001768,2025-04-27,3,2836237.81,3 large credits with 80%+ moved out within 48 hours,C01490,Retail,Low,0,4.0,Medium
+AL0054,R4_DORMANT_REACTIVATION,A000425,2026-01-18,1,876021.81,Large transaction after 264 days inactive,C00366,Retail,Medium,0,3.5999999999999996,Low
+AL0055,R4_DORMANT_REACTIVATION,A000504,2026-01-20,1,1048647.85,Large transaction after 272 days inactive,C00434,Retail,Medium,0,3.5999999999999996,Low
+AL0056,R1_STRUCTURING,A000590,2025-10-04,8,352987.32,Up to 8 cash deposits of Rs 40k-50k within 7 days,C00506,Retail,Medium,0,3.5999999999999996,Low
+AL0057,R4_DORMANT_REACTIVATION,A000889,2026-01-18,1,905004.06,Large transaction after 276 days inactive,C00757,Retail,Medium,0,3.5999999999999996,Low
+AL0058,R1_STRUCTURING,A000969,2025-05-16,6,282691.24,Up to 6 cash deposits of Rs 40k-50k within 7 days,C00825,Retail,,0,3.5999999999999996,Low
+AL0059,R1_STRUCTURING,A001054,2025-07-17,5,229913.79,Up to 5 cash deposits of Rs 40k-50k within 7 days,C00898,Retail,,0,3.5999999999999996,Low
+AL0060,R4_DORMANT_REACTIVATION,A001267,2026-02-23,1,710233.73,Large transaction after 306 days inactive,C01073,Retail,Medium,0,3.5999999999999996,Low
+AL0061,R4_DORMANT_REACTIVATION,A001369,2026-01-10,1,303499.76,Large transaction after 259 days inactive,C01161,Retail,Medium,0,3.5999999999999996,Low
+AL0062,R1_STRUCTURING,A001479,2026-03-23,7,309158.25,Up to 7 cash deposits of Rs 40k-50k within 7 days,C01256,SME,Medium,0,3.5999999999999996,Low
+AL0063,R1_STRUCTURING,A001493,2025-10-09,7,306251.36,Up to 7 cash deposits of Rs 40k-50k within 7 days,C01269,Retail,Medium,0,3.5999999999999996,Low
+AL0064,R1_STRUCTURING,A000001,2026-03-10,6,268412.66,Up to 6 cash deposits of Rs 40k-50k within 7 days,C00001,Retail,Low,0,3.0,Low
+AL0065,R4_DORMANT_REACTIVATION,A000176,2026-01-14,1,531399.48,Large transaction after 265 days inactive,C00154,Retail,Low,0,3.0,Low
+AL0066,R4_DORMANT_REACTIVATION,A000330,2026-02-10,1,1150500.69,Large transaction after 288 days inactive,C00285,Retail,Low,0,3.0,Low
+AL0067,R1_STRUCTURING,A000346,2025-07-19,8,343118.37,Up to 8 cash deposits of Rs 40k-50k within 7 days,C00299,Retail,Low,0,3.0,Low
+AL0068,R1_STRUCTURING,A000464,2025-05-21,8,371279.32,Up to 8 cash deposits of Rs 40k-50k within 7 days,C00398,Retail,Low,0,3.0,Low
+AL0069,R1_STRUCTURING,A000560,2025-06-16,5,227934.17,Up to 5 cash deposits of Rs 40k-50k within 7 days,C00480,Retail,Low,0,3.0,Low
+AL0070,R4_DORMANT_REACTIVATION,A000565,2026-02-22,1,571717.35,Large transaction after 298 days inactive,C00485,Retail,Low,0,3.0,Low
+AL0071,R1_STRUCTURING,A000606,2026-02-20,6,264078.81,Up to 6 cash deposits of Rs 40k-50k within 7 days,C00521,SME,Low,0,3.0,Low
+AL0072,R4_DORMANT_REACTIVATION,A000695,2026-02-24,1,687128.9,Large transaction after 303 days inactive,C00594,Retail,Low,0,3.0,Low
+AL0073,R1_STRUCTURING,A000775,2025-08-05,8,354067.99,Up to 8 cash deposits of Rs 40k-50k within 7 days,C00662,SME,Low,0,3.0,Low
+AL0074,R1_STRUCTURING,A001012,2025-09-16,5,214681.06,Up to 5 cash deposits of Rs 40k-50k within 7 days,C00862,Retail,Low,0,3.0,Low
+AL0075,R1_STRUCTURING,A001150,2025-06-21,8,344332.17,Up to 8 cash deposits of Rs 40k-50k within 7 days,C00977,Retail,Low,0,3.0,Low
+AL0076,R4_DORMANT_REACTIVATION,A001257,2026-02-19,1,811835.76,Large transaction after 295 days inactive,C01065,Retail,Low,0,3.0,Low
+AL0077,R1_STRUCTURING,A001286,2026-01-26,5,233307.47,Up to 5 cash deposits of Rs 40k-50k within 7 days,C01088,Retail,Low,0,3.0,Low
+AL0078,R1_STRUCTURING,A001307,2025-08-08,8,354603.4,Up to 8 cash deposits of Rs 40k-50k within 7 days,C01108,Retail,Low,0,3.0,Low
+AL0079,R1_STRUCTURING,A001398,2025-06-17,5,220624.1,Up to 5 cash deposits of Rs 40k-50k within 7 days,C01184,Retail,Low,0,3.0,Low
+AL0080,R1_STRUCTURING,A001437,2025-08-27,6,252667.3,Up to 6 cash deposits of Rs 40k-50k within 7 days,C01217,Retail,Low,0,3.0,Low
+AL0081,R1_STRUCTURING,A001563,2025-06-08,5,230033.29,Up to 5 cash deposits of Rs 40k-50k within 7 days,C01323,Retail,Low,0,3.0,Low
+AL0082,R4_DORMANT_REACTIVATION,A001589,2026-01-30,1,1132283.85,Large transaction after 281 days inactive,C01346,Retail,Low,0,3.0,Low
+AL0083,R1_STRUCTURING,A001616,2026-03-14,6,263650.5,Up to 6 cash deposits of Rs 40k-50k within 7 days,C01368,Retail,Low,0,3.0,Low
+AL0084,R4_DORMANT_REACTIVATION,A001664,2026-02-14,1,333203.81,Large transaction after 291 days inactive,C01405,Retail,Low,0,3.0,Low
+AL0085,R1_STRUCTURING,A001740,2025-09-20,8,372773.96,Up to 8 cash deposits of Rs 40k-50k within 7 days,C01468,Retail,Low,0,3.0,Low
+AL0086,R1_STRUCTURING,A001745,2025-09-05,8,367120.3,Up to 8 cash deposits of Rs 40k-50k within 7 days,C01472,Retail,Low,0,3.0,Low
+AL0087,R1_STRUCTURING,A001757,2025-07-15,7,305666.73,Up to 7 cash deposits of Rs 40k-50k within 7 days,C01482,Retail,Low,0,3.0,Low

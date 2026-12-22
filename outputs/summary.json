@@ -1,0 +1,33 @@
+{
+  "data": "SIMULATED - fictional bank, FY2025-26 (Apr 2025 - Mar 2026), INR",
+  "feed_rows": 224183,
+  "clean_rows": 223980,
+  "rows_excluded": 203,
+  "customers": 1500,
+  "accounts": 1780,
+  "dq_checks": 14,
+  "dq_failing_records": 486,
+  "alerts": 87,
+  "alerts_by_priority": {
+    "Medium": 45,
+    "Low": 34,
+    "High": 8
+  },
+  "ctr_account_months": 8,
+  "recon_breaks": 207,
+  "recon_break_value_inr": 9063725.89,
+  "recon_breaks_by_cause": {
+    "Duplicate rows in feed": 119,
+    "Transaction missing from feed": 39,
+    "Invalid amount in feed": 30,
+    "Posting after account closure": 19
+  },
+  "planted_cases": 80,
+  "planted_detected": 80,
+  "sql_seconds": {
+    "01_staging.sql": 0.58,
+    "02_data_quality.sql": 0.24,
+    "03_aml_rules.sql": 3.93,
+    "04_reconciliation.sql": 0.33
+  }
+}
