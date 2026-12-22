@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+outputs/bank.db
+data/transactions_feed.csv
+data/ledger_month_end.csv
